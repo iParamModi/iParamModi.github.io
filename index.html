@@ -1683,7 +1683,7 @@
                                 <h4 class="xp-role-heading">
                                     <button class="xp-role-head" type="button" aria-expanded="false" aria-controls="xp-walmart-summer-intern">
                                         <span class="xp-role-main">
-                                            <span class="xp-role-title">Summer Intern</span>
+                                            <span class="xp-role-title">SDE Summer Intern</span>
                                             <span class="xp-role-meta">
                                                 <span><i class="far fa-calendar" aria-hidden="true"></i> May 2026 — July 2026</span>
                                                 <span><i class="fas fa-location-dot" aria-hidden="true"></i> Bangalore, Karnataka, India</span>
@@ -1695,11 +1695,10 @@
                                     <div class="xp-details-inner">
                                         <div class="xp-details-body">
                                             <ul class="bullets">
-                                                <li>Contributed to an AI-powered debugging assistant that helps engineers investigate production issues by reasoning over live logs and system data.</li>
-                                                <li>Integrated real-time log observability tooling and built a sanitization pipeline to securely clean and structure raw logs for downstream analysis.</li>
-                                                <li>Implemented secure authentication and server-side credential handling to safely enable integrations with internal services.</li>
-                                                <li>Diagnosed and resolved critical reliability issues in the log retrieval pipeline, restoring consistent access to production data.</li>
-                                                <li>Collaborated on integrating the backend with a new unified front-end, gaining hands-on experience with full-stack development in a production environment.</li>
+                                                <li>Connected an internal <strong>AI debugging assistant</strong> to <strong>OpenObserve</strong>, the production log store, handling login tokens and log queries so it can answer incident questions using live logs.</li>
+                                                <li>Traced why production logs were silently coming back empty by reading the pipeline's own logs, fixed the <strong>three root causes</strong>, and improved how the assistant handles time-range queries.</li>
+                                                <li>Built a <strong>log-cleaning pipeline</strong> that removes secrets and groups repeated lines, reducing the text sent to the LLM.</li>
+                                                <li>Secured access with <strong>PingFed SSO</strong> and team-based checks, and kept private keys on the server through a signing proxy.</li>
                                             </ul>
                                         </div>
                                     </div>
